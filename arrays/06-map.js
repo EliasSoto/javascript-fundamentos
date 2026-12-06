@@ -1,7 +1,7 @@
 
 const usuarios = [
     { edad: 17, nombre: 'Pedro' },
-    { edad: 13, nombre: 'Juan' },
+    { edad: 13, nombre: 'Patrick' },
     { edad: 25, nombre: 'Diego' },
     { edad: 32, nombre: 'Camila' },
 ];
